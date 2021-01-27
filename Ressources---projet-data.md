@@ -12,3 +12,10 @@ Calculateur : https://covidtracker.fr/calculateur-risque-covid/
 
 Déficit en données : https://datadeficits.firstdraftnews.org/?utm_content=bufferb05f3&utm_medium=social&utm_source=twitter.com&utm_campaign=ejcsocia
 
+GIJN : https://gijn.org/2020/06/29/comment-les-journalistes-peuvent-recenser-les-morts-du-covid-19/
+
+Modification des modes de calcul : https://www.sudinfo.be/id296432/article/2020-12-16/coronavirus-gros-changement-dans-les-rapports-epidemiologiques-quotidiens-de
+
+Demande de documents administratifs Covid Be : https://twitter.com/dervalguillaume/status/1352953161158447104
+
+Approche critique des données : https://www.youtube.com/watch?v=sxYrzzy3cq8 + https://towardsdatascience.com/lessons-from-how-to-lie-with-statistics-57060c0d2f19 +  https://medium.com/seek-blog/how-to-lie-with-statistics-b671b66399d +  http://albertocairo.com/
