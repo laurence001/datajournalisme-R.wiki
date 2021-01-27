@@ -14,6 +14,8 @@ Déficit en données : https://datadeficits.firstdraftnews.org/?utm_content=buff
 
 GIJN : https://gijn.org/2020/06/29/comment-les-journalistes-peuvent-recenser-les-morts-du-covid-19/
 
+Worldometer : https://www.worldometers.info/coronavirus/country/belgium/
+
 Modification des modes de calcul : https://www.sudinfo.be/id296432/article/2020-12-16/coronavirus-gros-changement-dans-les-rapports-epidemiologiques-quotidiens-de
 
 Demande de documents administratifs Covid Be : https://twitter.com/dervalguillaume/status/1352953161158447104
