@@ -20,4 +20,6 @@ Modification des modes de calcul : https://www.sudinfo.be/id296432/article/2020-
 
 Demande de documents administratifs Covid Be : https://twitter.com/dervalguillaume/status/1352953161158447104
 
+Effets indésirables vaccination : https://www.afmps.be/fr/news/coronavirus_apercu_hebdomadaire_des_effets_indesirables_des_vaccins_contre_la_covid_19_du_28
+
 Approche critique des données : https://www.youtube.com/watch?v=sxYrzzy3cq8 + https://towardsdatascience.com/lessons-from-how-to-lie-with-statistics-57060c0d2f19 +  https://medium.com/seek-blog/how-to-lie-with-statistics-b671b66399d +  http://albertocairo.com/
