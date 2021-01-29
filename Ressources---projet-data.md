@@ -22,4 +22,6 @@ Demande de documents administratifs Covid Be : https://twitter.com/dervalguillau
 
 Effets indésirables vaccination : https://www.afmps.be/fr/news/coronavirus_apercu_hebdomadaire_des_effets_indesirables_des_vaccins_contre_la_covid_19_du_28
 
+Qualité de l'air et Covid-19 : https://www.eea.europa.eu/themes/air/air-quality-and-covid19
+
 Approche critique des données : https://www.youtube.com/watch?v=sxYrzzy3cq8 + https://towardsdatascience.com/lessons-from-how-to-lie-with-statistics-57060c0d2f19 +  https://medium.com/seek-blog/how-to-lie-with-statistics-b671b66399d +  http://albertocairo.com/
